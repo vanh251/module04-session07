@@ -1,0 +1,11 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/patient_db
+    username: postgres
+    password: vietanh2k5
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+app:
+  welcome: Chào mừng tới BV RikkeiAcademy
